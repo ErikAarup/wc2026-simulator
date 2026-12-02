@@ -1,6 +1,6 @@
 {
   "_comment": "World Football Elo ratings for the 48 WC2026 teams. Source: eloratings.net/2026_World_Cup 'Current Ratings' (already reflects played group matches). Team names match copabet_picks.py MATCHES exactly. Hand-refreshable: re-scrape current ratings and update 'updated' + values.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "source": "eloratings.net",
   "ratings": {
     "Algeria": 1688,
@@ -25,7 +25,7 @@
     "Ghana": 1515,
     "Haiti": 1545,
     "Iran": 1743,
-    "Iraq": 1539,
+    "Iraq": 1538,
     "Ivory Coast": 1719,
     "Japan": 1898,
     "Jordan": 1644,
