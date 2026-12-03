@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "n_sims": 200000,
   "calibration": {
     "B": 275.0,
@@ -9,7 +9,7 @@
   "ratings_source": {
     "mode": "market",
     "source": "polymarket",
-    "fetched_at": "2026-12-02T03:17:20+00:00",
+    "fetched_at": "2026-12-03T07:59:06+00:00",
     "fit_error": 0.0,
     "target": {
       "Spain": 1.0
@@ -792,7 +792,7 @@
       }
     },
     "Australia": {
-      "elo": 1772,
+      "elo": 1773,
       "win_group": 0.0,
       "runner_up": 1.0,
       "advance": 1.0,
@@ -2188,7 +2188,7 @@
           "opponents": [
             {
               "name": "Australia",
-              "elo": 1772,
+              "elo": 1773,
               "faceProb": 1.0,
               "beatProb": 1.0
             }
@@ -2226,7 +2226,7 @@
           {
             "round": "R32",
             "opponent": "Australia",
-            "elo": 1772,
+            "elo": 1773,
             "condProb": 1.0,
             "reachProb": 1.0,
             "beatProb": 1.0,
@@ -2938,7 +2938,7 @@
       }
     },
     "Iraq": {
-      "elo": 1538,
+      "elo": 1539,
       "win_group": 0.0,
       "runner_up": 0.0,
       "advance": 0.0,
