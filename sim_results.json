@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "n_sims": 200000,
   "calibration": {
     "B": 275.0,
@@ -9,7 +9,7 @@
   "ratings_source": {
     "mode": "market",
     "source": "polymarket",
-    "fetched_at": "2026-12-03T07:59:06+00:00",
+    "fetched_at": "2026-12-04T15:11:14+00:00",
     "fit_error": 0.0,
     "target": {
       "Spain": 1.0
@@ -1412,7 +1412,7 @@
           "opponents": [
             {
               "name": "South Africa",
-              "elo": 1593,
+              "elo": 1592,
               "faceProb": 1.0,
               "beatProb": 1.0
             }
@@ -1450,7 +1450,7 @@
           {
             "round": "R32",
             "opponent": "South Africa",
-            "elo": 1593,
+            "elo": 1592,
             "condProb": 1.0,
             "reachProb": 1.0,
             "beatProb": 1.0,
@@ -4490,7 +4490,7 @@
       }
     },
     "South Africa": {
-      "elo": 1593,
+      "elo": 1592,
       "win_group": 0.0,
       "runner_up": 1.0,
       "advance": 1.0,

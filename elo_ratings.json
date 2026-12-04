@@ -1,6 +1,6 @@
 {
   "_comment": "World Football Elo ratings for the 48 WC2026 teams. Source: eloratings.net/2026_World_Cup 'Current Ratings' (already reflects played group matches). Team names match copabet_picks.py MATCHES exactly. Hand-refreshable: re-scrape current ratings and update 'updated' + values.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "source": "eloratings.net",
   "ratings": {
     "Algeria": 1688,
@@ -41,7 +41,7 @@
     "Saudi Arabia": 1642,
     "Scotland": 1715,
     "Senegal": 1812,
-    "South Africa": 1593,
+    "South Africa": 1592,
     "South Korea": 1723,
     "Spain": 2258,
     "Sweden": 1783,
