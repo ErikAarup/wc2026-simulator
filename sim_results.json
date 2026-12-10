@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "n_sims": 200000,
   "calibration": {
     "B": 275.0,
     "T": 2.32,
-    "mae": 0.054
+    "mae": 0.0538
   },
   "ratings_source": {
     "mode": "market",
     "source": "polymarket",
-    "fetched_at": "2026-12-09T21:28:51+00:00",
+    "fetched_at": "2026-12-10T23:17:06+00:00",
     "fit_error": 0.0,
     "target": {
       "Spain": 1.0
@@ -792,7 +792,7 @@
       }
     },
     "Australia": {
-      "elo": 1773,
+      "elo": 1772,
       "win_group": 0.0,
       "runner_up": 1.0,
       "advance": 1.0,
@@ -1412,7 +1412,7 @@
           "opponents": [
             {
               "name": "South Africa",
-              "elo": 1592,
+              "elo": 1593,
               "faceProb": 1.0,
               "beatProb": 1.0
             }
@@ -1450,7 +1450,7 @@
           {
             "round": "R32",
             "opponent": "South Africa",
-            "elo": 1592,
+            "elo": 1593,
             "condProb": 1.0,
             "reachProb": 1.0,
             "beatProb": 1.0,
@@ -2188,7 +2188,7 @@
           "opponents": [
             {
               "name": "Australia",
-              "elo": 1773,
+              "elo": 1772,
               "faceProb": 1.0,
               "beatProb": 1.0
             }
@@ -2226,7 +2226,7 @@
           {
             "round": "R32",
             "opponent": "Australia",
-            "elo": 1773,
+            "elo": 1772,
             "condProb": 1.0,
             "reachProb": 1.0,
             "beatProb": 1.0,
@@ -3859,7 +3859,7 @@
       }
     },
     "Panama": {
-      "elo": 1661,
+      "elo": 1649,
       "win_group": 0.0,
       "runner_up": 0.0,
       "advance": 0.0,
@@ -4490,7 +4490,7 @@
       }
     },
     "South Africa": {
-      "elo": 1592,
+      "elo": 1593,
       "win_group": 0.0,
       "runner_up": 1.0,
       "advance": 1.0,
@@ -5435,7 +5435,7 @@
       }
     },
     "Uzbekistan": {
-      "elo": 1646,
+      "elo": 1645,
       "win_group": 0.0,
       "runner_up": 0.0,
       "advance": 0.0,
