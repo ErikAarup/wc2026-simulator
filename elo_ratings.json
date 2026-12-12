@@ -1,11 +1,11 @@
 {
   "_comment": "World Football Elo ratings for the 48 WC2026 teams. Source: eloratings.net/2026_World_Cup 'Current Ratings' (already reflects played group matches). Team names match copabet_picks.py MATCHES exactly. Hand-refreshable: re-scrape current ratings and update 'updated' + values.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "source": "eloratings.net",
   "ratings": {
     "Algeria": 1688,
     "Argentina": 2158,
-    "Australia": 1772,
+    "Australia": 1773,
     "Austria": 1838,
     "Belgium": 1994,
     "Bosnia & Herzegovina": 1672,
@@ -29,11 +29,11 @@
     "Ivory Coast": 1719,
     "Japan": 1898,
     "Jordan": 1644,
-    "Mexico": 1841,
+    "Mexico": 1842,
     "Morocco": 1899,
     "Netherlands": 1953,
     "New Zealand": 1563,
-    "Norway": 1935,
+    "Norway": 1934,
     "Panama": 1649,
     "Paraguay": 1856,
     "Portugal": 2005,
@@ -48,7 +48,7 @@
     "Switzerland": 1976,
     "Tunisia": 1488,
     "Turkey": 1750,
-    "USA": 1810,
+    "USA": 1811,
     "Uruguay": 1870,
     "Uzbekistan": 1645
   }
