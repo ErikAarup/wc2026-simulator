@@ -1,7 +1,7 @@
 {
   "source": "polymarket",
   "event": "world-cup-winner",
-  "fetched_at": "2026-12-13T22:01:44+00:00",
+  "fetched_at": "2026-12-15T02:24:20+00:00",
   "prices": {
     "Spain": 1.0
   }
