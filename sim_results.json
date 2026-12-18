@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "n_sims": 200000,
   "calibration": {
     "B": 275.0,
@@ -9,7 +9,7 @@
   "ratings_source": {
     "mode": "market",
     "source": "polymarket",
-    "fetched_at": "2026-12-17T13:36:36+00:00",
+    "fetched_at": "2026-12-18T13:09:32+00:00",
     "fit_error": 0.0,
     "target": {
       "Spain": 1.0
